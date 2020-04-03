@@ -1,3 +1,4 @@
+[Force Install the Extension]
 # Force Installing the Extension:
 1. Go to admin.google.com > 3 bar "hamburger" menu at top left.
 2. Devices > Chrome > Apps > Users & browsers

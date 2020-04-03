@@ -1,2 +1,2 @@
-# Articles
+# How-To
 * [[Force Install the Extension]]
